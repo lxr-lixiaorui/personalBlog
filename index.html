@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>极客空间</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- 导航栏 -->
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">~/dev/blog</div>
+                <div class="nav-links">
+                    <a href="#/" class="nav-link active">Home</a>
+                    <a href="#/articles" class="nav-link">Articles</a>
+                    <a href="#/gallery" class="nav-link">Gallery</a>
+                    <a href="#/upload" class="nav-link">Upload</a>
+                    <a href="#/about" class="nav-link">About</a>
+                </div>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+
+        <!-- 主内容区域 -->
+        <main id="main-content">
+            <!-- 路由内容将在这里动态加载 -->
+            <div id="home-page" class="page active">
+                <div class="container">
+                    <section class="hero">
+                        <h1>Hello, World!</h1>
+                        <p class="terminal-text">root@geek:~$ <span class="typing-text">echo "Welcome to my digital playground"</span></p>
+                    </section>
+                    
+                    <section class="achievements">
+                        <h2>&lt;Skills /&gt;</h2>
+                        <div class="cards-container">
+                            <div class="card">
+                                <div class="card-icon"><i class="fas fa-code"></i></div>
+                                <h3>Tech Stack</h3>
+                                <div class="code-block">
+                                    <span class="code-line"><span class="code-keyword">const</span> <span class="code-function">skills</span> = {</span>
+                                    <span class="code-line">  <span class="code-string">frontend</span>: [<span class="code-string">'React'</span>, <span class="code-string">'Vue'</span>, <span class="code-string">'TypeScript'</span>],</span>
+                                    <span class="code-line">  <span class="code-string">backend</span>: [<span class="code-string">'Node.js'</span>, <span class="code-string">'Python'</span>],</span>
+                                    <span class="code-line">  <span class="code-string">other</span>: [<span class="code-string">'UI/UX'</span>, <span class="code-string">'Data Analysis'</span>]</span>
+                                    <span class="code-line">};</span>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                                <h3>Education</h3>
+                                <div class="code-block">
+                                    <span class="code-line"><span class="code-keyword">class</span> <span class="code-function">Education</span> {</span>
+                                    <span class="code-line">  <span class="code-function">constructor</span>() {</span>
+                                    <span class="code-line">    <span class="code-keyword">this</span>.degree = <span class="code-string">'B.Sc Computer Science'</span>;</span>
+                                    <span class="code-line">    <span class="code-keyword">this</span>.focus = <span class="code-string">'AI & Machine Learning'</span>;</span>
+                                    <span class="code-line">  }</span>
+                                    <span class="code-line">}</span>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-icon"><i class="fas fa-terminal"></i></div>
+                                <h3>Experience</h3>
+                                <div class="code-block">
+                                    <span class="code-line"><span class="code-comment">// Professional Timeline</span></span>
+                                    <span class="code-line"><span class="code-keyword">function</span> <span class="code-function">getExperience</span>() {</span>
+                                    <span class="code-line">  <span class="code-keyword">return</span> [</span>
+                                    <span class="code-line">    { <span class="code-string">role</span>: <span class="code-string">'Web Developer'</span>, <span class="code-string">years</span>: 3 },</span>
+                                    <span class="code-line">    { <span class="code-string">role</span>: <span class="code-string">'Open Source Contributor'</span> }</span>
+                                    <span class="code-line">  ];</span>
+                                    <span class="code-line">}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <section class="latest-articles">
+                        <h2>&lt;Latest Posts /&gt;</h2>
+                        <div class="cards-container">
+                            <div class="article-card card">
+                                <div class="card-header">
+                                    <h3>提高编程效率的10个技巧</h3>
+                                    <span class="date">2023-06-15</span>
+                                </div>
+                                <div class="card-body">
+                                    <p class="article-excerpt">分享一些提高日常编程效率的小技巧和工具推荐，包括VS Code插件、键盘快捷键和自动化脚本...</p>
+                                </div>
+                                <div class="card-footer">
+                                    <div class="tags">
+                                        <span class="tag">编程</span>
+                                        <span class="tag">工具</span>
+                                    </div>
+                                    <a href="#/articles/1" class="read-more">阅读更多 <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                            <div class="article-card card">
+                                <div class="card-header">
+                                    <h3>机器学习入门指南</h3>
+                                    <span class="date">2023-05-28</span>
+                                </div>
+                                <div class="card-body">
+                                    <p class="article-excerpt">从零开始学习机器学习的完整路线图，包括必备数学知识、推荐学习资源和实战项目...</p>
+                                </div>
+                                <div class="card-footer">
+                                    <div class="tags">
+                                        <span class="tag">AI</span>
+                                        <span class="tag">教程</span>
+                                    </div>
+                                    <a href="#/articles/2" class="read-more">阅读更多 <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="view-all">
+                            <a href="#/articles" class="btn">查看全部文章</a>
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <!-- 其他页面模板 -->
+            <div id="articles-page" class="page">
+                <div class="container">
+                    <h1>文章列表</h1>
+                    <div class="articles-list">
+                        <!-- 文章列表将通过JS动态加载 -->
+                    </div>
+                </div>
+            </div>
+
+            <div id="gallery-page" class="page">
+                <div class="container">
+                    <h1>照片集</h1>
+                    <div class="gallery-grid">
+                        <!-- 照片集将通过JS动态加载 -->
+                    </div>
+                </div>
+            </div>
+
+            <div id="upload-page" class="page">
+                <div class="container">
+                    <h1>上传文章</h1>
+                    <form id="article-form" class="upload-form">
+                        <div class="form-group">
+                            <label for="title">标题</label>
+                            <input type="text" id="title" name="title" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cover">封面图片</label>
+                            <input type="file" id="cover" name="cover" accept="image/*">
+                        </div>
+                        <div class="form-group">
+                            <label for="content">内容</label>
+                            <textarea id="content" name="content" rows="10" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="tags">标签（用逗号分隔）</label>
+                            <input type="text" id="tags" name="tags">
+                        </div>
+                        <button type="submit" class="btn">发布文章</button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="about-page" class="page">
+                <div class="container">
+                    <h1>关于我</h1>
+                    <div class="about-content">
+                        <div class="profile-image">
+                            <img src="https://via.placeholder.com/300" alt="个人照片">
+                        </div>
+                        <div class="profile-info">
+                            <h2>个人简介</h2>
+                            <p>这里是您的个人简介内容，可以介绍您的兴趣爱好、专业背景等信息。</p>
+                            <h2>联系方式</h2>
+                            <ul class="contact-list">
+                                <li><i class="fas fa-envelope"></i> email@example.com</li>
+                                <li><i class="fab fa-github"></i> github.com/yourusername</li>
+                                <li><i class="fab fa-weixin"></i> wechat_id</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- 页脚 -->
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2023 个人博客. 保留所有权利.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-weibo"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/router.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
